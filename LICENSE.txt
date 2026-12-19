@@ -1,0 +1,52 @@
+GROOVY BOX — FREEWARE LICENCE
+Copyright (c) 2026 Lluís García Torcal. All rights reserved.
+
+Groovy Box (the browser version, the VST3 plugin and the standalone app,
+together "the Software") is free software in the sense of free of charge.
+It is not open source.
+
+1. WHAT YOU MAY DO
+   - Download and use the Software for free, on as many of your own
+     computers as you like.
+   - Use it for any purpose, including commercial music production.
+     Everything you make with it (songs, beats, WAV and MIDI files,
+     projects) belongs to you. No credit is required.
+
+2. WHAT YOU MAY NOT DO
+   - Sell, rent, lend or sublicense the Software, or include it in any
+     bundle, pack, collection or product, paid or free.
+   - Re-upload, mirror or repost the Software on any other website,
+     store, file host or service. To share it, share the link to the
+     official page instead.
+   - Modify, decompile, disassemble or reverse engineer the Software,
+     or make derivative versions of it, except where the law expressly
+     allows this.
+   - Remove or change this licence, the credits or the third-party notices.
+
+3. OFFICIAL DOWNLOADS
+   The only official places to get the Software are
+   https://www.lluisgarcia.es and the Releases page of
+   https://github.com/lluisgarcia/groovy-box.
+   Copies from anywhere else are not authorised and may not be safe.
+
+4. THIRD-PARTY SOFTWARE
+   The Software contains open-source components under their own
+   licences, listed in THIRD_PARTY_NOTICES.txt. Those licences apply
+   to those components.
+
+5. NOT SIGNED
+   The Windows files are not code-signed, so Windows may show a warning
+   when you first run them. Files from the official downloads are safe.
+
+6. NO WARRANTY
+   The Software is provided "as is", without warranty of any kind.
+   In no event shall the author be liable for any claim, damages or
+   other liability arising from the use of the Software.
+
+7. ENDING
+   This licence ends automatically if you break its terms. The author
+   may publish later versions of the Software under different terms;
+   this licence applies to the version it came with.
+
+Designed by Lluís García, built with the help of AI tools.
+VST is a trademark of Steinberg Media Technologies GmbH.
