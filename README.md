@@ -1,5 +1,7 @@
 # Groovy Box
 
+![Groovy Box screenshot](groovy-box.webp)
+
 A groovebox you can play in your browser or load as a VST3 plugin or standalone app. Ten-track step sequencer, 16 drum kits, bass and pad engines, three sound labs, a master effects rack, and a compressor and EQ on every bus.
 
 Free to use, including for music you sell. Version 1.0.0.
